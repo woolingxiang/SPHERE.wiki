@@ -88,6 +88,9 @@ par(mfrow=c(1,2))
 sa1 = spatial_adjust(objs[[1]],feature='PTPRZ1',plot=T)
 
 # transformed map: rotate 0 degree, with vertical mirror
+# rotate_mirror: a vector of two elements controlling image transformation. 
+# The first element (rotate) is the rotation angle in degrees, valid values are 0, 90, 180, or 270. 
+# The second element (mirror) is a character specifying mirroring: 'Y' for yes, 'N' for no.  
 sa1 = spatial_adjust(objs[[1]],feature='PTPRZ1',rotate_mirror = c(0,'Y'),plot=T)
 ```
 <img width="660" height="300" alt="image" src="https://github.com/user-attachments/assets/73c6c976-444e-4eb4-b609-a11c66fafdc1" />
